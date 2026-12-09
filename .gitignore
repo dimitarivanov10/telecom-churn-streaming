@@ -1,0 +1,20 @@
+# Local datasets & database storage
+data/*.csv
+pgdata/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Local MLflow artifacts & runs
+mlruns/
+mlartifacts/
+
+# Virtual environments & IDE
+.venv/
+venv/
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
